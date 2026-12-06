@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remont_master_pro — Ремонт бытовой техники и ТВ в Астане</title>
+    <script src="https://tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-white font-sans antialiased">
+
+    <!-- Шапка -->
+    <header class="border-b border-slate-800 bg-slate-900/80 sticky top-0 z-50 backdrop-blur">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div>
+                <span class="text-xl font-extrabold tracking-tight text-blue-500">REMONT_MASTER</span><span class="text-xl font-extrabold text-white">_PRO</span>
+                <p class="text-xs text-slate-400">Астана • Рейтинг 5.0 ⭐</p>
+            </div>
+            <a href="https://wa.me" class="bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-sm py-2.5 px-4 rounded-xl transition shadow-lg shadow-emerald-500/20">
+                WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="container mx-auto px-4 py-14 text-center">
+        <div class="inline-block bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+            Выезд и диагностика — БЕСПЛАТНО
+        </div>
+        <h1 class="text-3xl md:text-5xl font-extrabold mb-5 leading-tight">
+            Быстрый ремонт бытовой техники и ТВ <span class="text-blue-500">в Астане</span>
+        </h1>
+        <p class="text-slate-400 text-base md:text-lg max-w-xl mx-auto mb-8">
+            Замена экранов, ремонт пылесосов, кухонной и крупной бытовой техники. Более 85 довольных клиентов с оценкой 5.0 в 2ГИС.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href="#order" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-xl shadow-lg shadow-blue-600/30 transition">
+                Вызвать мастера бесплатно
+            </a>
+            <a href="#services" class="bg-slate-800 hover:bg-slate-700 text-white font-semibold py-4 px-8 rounded-xl transition">
+                Услуги и цены
+            </a>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="container mx-auto px-4 py-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-center">
+            <div class="bg-slate-900 p-4 rounded-2xl border border-slate-800">
+                <div class="text-2xl font-extrabold text-blue-500">0 ₸</div>
+                <div class="text-xs text-slate-400 mt-1">Выезд и диагностика</div>
+            </div>
+            <div class="bg-slate-900 p-4 rounded-2xl border border-slate-800">
+                <div class="text-2xl font-extrabold text-blue-500">5.0 ⭐</div>
+                <div class="text-xs text-slate-400 mt-1">86 оценок в 2ГИС</div>
+            </div>
+            <div class="bg-slate-900 p-4 rounded-2xl border border-slate-800">
+                <div class="text-2xl font-extrabold text-blue-500">1 день</div>
+                <div class="text-xs text-slate-400 mt-1">Срочный ремонт</div>
+            </div>
+            <div class="bg-slate-900 p-4 rounded-2xl border border-slate-800">
+                <div class="text-2xl font-extrabold text-blue-500">Гарантия</div>
+                <div class="text-xs text-slate-400 mt-1">На работы и детали</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="container mx-auto px-4 py-12">
+        <h2 class="text-2xl font-bold mb-6 text-center">Наши направления</h2>
+        <div class="grid md:grid-cols-3 gap-4">
+            <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800">
+                <h3 class="text-lg font-bold mb-2 text-blue-400">Ремонт ТВ и замена экранов</h3>
+                <p class="text-slate-400 text-sm">Замена матриц, подсветки, ремонт блоков питания. Также есть продажа проверенных ТВ.</p>
+            </div>
+            <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800">
+                <h3 class="text-lg font-bold mb-2 text-blue-400">Мелкая бытовая техника</h3>
+                <p class="text-slate-400 text-sm">Ремонт вертикальных и робот-пылесосов, парогенераторов, миксеров и грилей.</p>
+            </div>
+            <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800">
+                <h3 class="text-lg font-bold mb-2 text-blue-400">Установка и выезд на дом</h3>
+                <p class="text-slate-400 text-sm">Оперативный выезд мастера по району Нура и всей Астане. Диагностика на месте.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма заявки -->
+    <section id="order" class="container mx-auto px-4 py-10 max-w-md">
+        <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 shadow-xl">
+            <h2 class="text-xl font-bold mb-2 text-center">Узнать стоимость ремонта</h2>
+            <p class="text-xs text-slate-400 text-center mb-5">Напишите, что сломалось — мастер ответит за 2 минуты</p>
+            <input type="text" id="device" placeholder="Что сломалось? (Например: ТВ Samsung)" class="w-full mb-3 p-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-blue-500">
+            <input type="text" id="problem" placeholder="Опишите проблему" class="w-full mb-5 p-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-blue-500">
+            <button onclick="sendWhatsApp()" class="w-full bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold py-3.5 rounded-xl transition">
+                Отправить в WhatsApp
+            </button>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-500 px-4">
+        <p class="text-slate-300 font-semibold mb-1">г. Астана, проспект Кабанбай батыра, 51 (район Нура)</p>
+        <p>Ежедневно с 10:00 до 19:30</p>
+    </footer>
+
+    <script>
+        function sendWhatsApp() {
+            const device = document.getElementById('device').value || 'Техника';
+            const problem = document.getElementById('problem').value || 'Нужна диагностика';
+            const phone = "77000000000"; // ВСТАВЬ ИХ НОМЕР СЮДА
+            const text = `Здравствуйте! Заявка с сайта.\nТехника: ${device}\nПроблема: ${problem}`;
+            window.open(`https://wa.me{phone}?text=${encodeURIComponent(text)}`, '_blank');
+        }
+    </script>
+
+</body>
+</html>
