@@ -96,7 +96,7 @@ function goWa() {
   var p = document.getElementById('prob').value || 'Нужна диагностика';
   var phone = "77080742323";
   var msg = "Здравствуйте! Заявка с сайта. Техника: " + d + ". Проблема: " + p;
- window.location.href = "https://wa.me" + phone + "?text=" + encodeURIComponent(msg);
+window.location.href = "https://wa.me" + encodeURIComponent(msg);
 }
 </script>
 
