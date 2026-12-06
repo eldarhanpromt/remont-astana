@@ -1,116 +1,107 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Remont_master_pro — Ремонт бытовой техники и ТВ в Астане</title>
-    <script src="https://tailwindcss.com"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Remont_master_pro — Ремонт техники в Астане</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+  body { background: #090d16; color: #f8fafc; line-height: 1.5; }
+  .container { max-width: 800px; margin: 0 auto; padding: 0 18px; }
+  header { background: rgba(15, 23, 42, 0.9); border-bottom: 1px solid #1e293b; padding: 14px 0; position: sticky; top: 0; z-index: 10; }
+  .nav { display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-size: 19px; font-weight: 900; letter-spacing: 0.5px; }
+  .logo span { color: #3b82f6; }
+  .sub { font-size: 12px; color: #94a3b8; }
+  .btn-wa-top { background: #10b981; color: #022c22; font-weight: 800; text-decoration: none; padding: 9px 16px; border-radius: 10px; font-size: 14px; }
+  .hero { text-align: center; padding: 48px 0 36px; background: radial-gradient(circle at top, #172554 0%, #090d16 70%); }
+  .badge { display: inline-block; background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.4); color: #60a5fa; font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 20px; margin-bottom: 16px; }
+  h1 { font-size: 30px; font-weight: 900; line-height: 1.2; margin-bottom: 14px; }
+  h1 span { color: #3b82f6; }
+  .hero p { color: #94a3b8; font-size: 15px; margin-bottom: 26px; }
+  .btn-main { display: block; width: 100%; max-width: 320px; margin: 0 auto; background: #2563eb; color: #fff; font-weight: 800; text-decoration: none; padding: 16px; border-radius: 14px; font-size: 16px; box-shadow: 0 8px 25px rgba(37, 99, 235, 0.35); }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0 36px; }
+  .stat-card { background: #111827; border: 1px solid #1f2937; padding: 16px; border-radius: 16px; text-align: center; }
+  .stat-num { font-size: 22px; font-weight: 900; color: #3b82f6; }
+  .stat-txt { font-size: 12px; color: #94a3b8; margin-top: 4px; }
+  h2 { font-size: 22px; font-weight: 800; text-align: center; margin-bottom: 18px; }
+  .card { background: #111827; border: 1px solid #1f2937; padding: 20px; border-radius: 16px; margin-bottom: 14px; }
+  .card h3 { color: #60a5fa; font-size: 17px; margin-bottom: 6px; }
+  .card p { color: #94a3b8; font-size: 14px; }
+  .form-box { background: linear-gradient(145deg, #111827, #0f172a); border: 1px solid #2563eb; padding: 24px 18px; border-radius: 20px; margin: 36px 0; }
+  input { width: 100%; background: #090d16; border: 1px solid #334155; color: #fff; padding: 14px; border-radius: 12px; margin-bottom: 12px; font-size: 15px; }
+  .btn-submit { width: 100%; background: #10b981; color: #022c22; font-weight: 800; border: none; padding: 15px; border-radius: 12px; font-size: 16px; cursor: pointer; }
+  footer { border-top: 1px solid #1e293b; text-align: center; padding: 24px 16px; color: #64748b; font-size: 13px; }
+</style>
 </head>
-<body class="bg-slate-950 text-white font-sans antialiased">
+<body>
 
-    <!-- Шапка -->
-    <header class="border-b border-slate-800 bg-slate-900/80 sticky top-0 z-50 backdrop-blur">
-        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
-            <div>
-                <span class="text-xl font-extrabold tracking-tight text-blue-500">REMONT_MASTER</span><span class="text-xl font-extrabold text-white">_PRO</span>
-                <p class="text-xs text-slate-400">Астана • Рейтинг 5.0 ⭐</p>
-            </div>
-            <a href="https://wa.me" class="bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-sm py-2.5 px-4 rounded-xl transition shadow-lg shadow-emerald-500/20">
-                WhatsApp
-            </a>
-        </div>
-    </header>
+<header>
+  <div class="container nav">
+    <div>
+      <div class="logo">REMONT_MASTER<span>_PRO</span></div>
+      <div class="sub">Астана • Рейтинг 5.0 ⭐</div>
+    </div>
+    <a href="https://wa.me" class="btn-wa-top">WhatsApp</a>
+  </div>
+</header>
 
-    <!-- Главный экран -->
-    <section class="container mx-auto px-4 py-14 text-center">
-        <div class="inline-block bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs font-semibold px-3 py-1 rounded-full mb-4">
-            Выезд и диагностика — БЕСПЛАТНО
-        </div>
-        <h1 class="text-3xl md:text-5xl font-extrabold mb-5 leading-tight">
-            Быстрый ремонт бытовой техники и ТВ <span class="text-blue-500">в Астане</span>
-        </h1>
-        <p class="text-slate-400 text-base md:text-lg max-w-xl mx-auto mb-8">
-            Замена экранов, ремонт пылесосов, кухонной и крупной бытовой техники. Более 85 довольных клиентов с оценкой 5.0 в 2ГИС.
-        </p>
-        <div class="flex flex-col sm:flex-row gap-3 justify-center">
-            <a href="#order" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-xl shadow-lg shadow-blue-600/30 transition">
-                Вызвать мастера бесплатно
-            </a>
-            <a href="#services" class="bg-slate-800 hover:bg-slate-700 text-white font-semibold py-4 px-8 rounded-xl transition">
-                Услуги и цены
-            </a>
-        </div>
-    </section>
+<section class="hero">
+  <div class="container">
+    <div class="badge">Выезд и диагностика — 0 ₸</div>
+    <h1>Срочный ремонт техники и ТВ <span>в Астане</span></h1>
+    <p>Замена экранов, ремонт пылесосов, кухонной и крупной бытовой техники. Более 85 довольных клиентов с оценкой 5.0 в 2ГИС.</p>
+    <a href="#order" class="btn-main">Вызвать мастера бесплатно</a>
+  </div>
+</section>
 
-    <!-- Преимущества -->
-    <section class="container mx-auto px-4 py-6">
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-center">
-            <div class="bg-slate-900 p-4 rounded-2xl border border-slate-800">
-                <div class="text-2xl font-extrabold text-blue-500">0 ₸</div>
-                <div class="text-xs text-slate-400 mt-1">Выезд и диагностика</div>
-            </div>
-            <div class="bg-slate-900 p-4 rounded-2xl border border-slate-800">
-                <div class="text-2xl font-extrabold text-blue-500">5.0 ⭐</div>
-                <div class="text-xs text-slate-400 mt-1">86 оценок в 2ГИС</div>
-            </div>
-            <div class="bg-slate-900 p-4 rounded-2xl border border-slate-800">
-                <div class="text-2xl font-extrabold text-blue-500">1 день</div>
-                <div class="text-xs text-slate-400 mt-1">Срочный ремонт</div>
-            </div>
-            <div class="bg-slate-900 p-4 rounded-2xl border border-slate-800">
-                <div class="text-2xl font-extrabold text-blue-500">Гарантия</div>
-                <div class="text-xs text-slate-400 mt-1">На работы и детали</div>
-            </div>
-        </div>
-    </section>
+<div class="container">
+  <div class="stats">
+    <div class="stat-card"><div class="stat-num">0 ₸</div><div class="stat-txt">Выезд и диагностика</div></div>
+    <div class="stat-card"><div class="stat-num">5.0 ⭐</div><div class="stat-txt">86 оценок в 2ГИС</div></div>
+    <div class="stat-card"><div class="stat-num">1 день</div><div class="stat-txt">Быстрый ремонт</div></div>
+    <div class="stat-card"><div class="stat-num">Гарантия</div><div class="stat-txt">На все работы</div></div>
+  </div>
 
-    <!-- Услуги -->
-    <section id="services" class="container mx-auto px-4 py-12">
-        <h2 class="text-2xl font-bold mb-6 text-center">Наши направления</h2>
-        <div class="grid md:grid-cols-3 gap-4">
-            <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800">
-                <h3 class="text-lg font-bold mb-2 text-blue-400">Ремонт ТВ и замена экранов</h3>
-                <p class="text-slate-400 text-sm">Замена матриц, подсветки, ремонт блоков питания. Также есть продажа проверенных ТВ.</p>
-            </div>
-            <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800">
-                <h3 class="text-lg font-bold mb-2 text-blue-400">Мелкая бытовая техника</h3>
-                <p class="text-slate-400 text-sm">Ремонт вертикальных и робот-пылесосов, парогенераторов, миксеров и грилей.</p>
-            </div>
-            <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800">
-                <h3 class="text-lg font-bold mb-2 text-blue-400">Установка и выезд на дом</h3>
-                <p class="text-slate-400 text-sm">Оперативный выезд мастера по району Нура и всей Астане. Диагностика на месте.</p>
-            </div>
-        </div>
-    </section>
+  <h2>Наши услуги</h2>
+  <div class="card">
+    <h3>Ремонт ТВ и замена экранов</h3>
+    <p>Замена матриц, подсветки, ремонт блоков питания. Также есть продажа проверенных телевизоров.</p>
+  </div>
+  <div class="card">
+    <h3>Мелкая бытовая техника</h3>
+    <p>Ремонт робот-пылесосов, вертикальных пылесосов, парогенераторов, миксеров и грилей.</p>
+  </div>
+  <div class="card">
+    <h3>Выезд мастера на дом</h3>
+    <p>Оперативный выезд по району Нура и всей Астане. Точная диагностика на месте.</p>
+  </div>
 
-    <!-- Форма заявки -->
-    <section id="order" class="container mx-auto px-4 py-10 max-w-md">
-        <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 shadow-xl">
-            <h2 class="text-xl font-bold mb-2 text-center">Узнать стоимость ремонта</h2>
-            <p class="text-xs text-slate-400 text-center mb-5">Напишите, что сломалось — мастер ответит за 2 минуты</p>
-            <input type="text" id="device" placeholder="Что сломалось? (Например: ТВ Samsung)" class="w-full mb-3 p-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-blue-500">
-            <input type="text" id="problem" placeholder="Опишите проблему" class="w-full mb-5 p-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-blue-500">
-            <button onclick="sendWhatsApp()" class="w-full bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold py-3.5 rounded-xl transition">
-                Отправить в WhatsApp
-            </button>
-        </div>
-    </section>
+  <div id="order" class="form-box">
+    <h2>Узнать цену ремонта</h2>
+    <input type="text" id="dev" placeholder="Что сломалось? (Например: ТВ Samsung)">
+    <input type="text" id="prob" placeholder="Опишите поломку">
+    <button class="btn-submit" onclick="goWa()">Отправить в WhatsApp</button>
+  </div>
+</div>
 
-    <!-- Подвал -->
-    <footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-500 px-4">
-        <p class="text-slate-300 font-semibold mb-1">г. Астана, проспект Кабанбай батыра, 51 (район Нура)</p>
-        <p>Ежедневно с 10:00 до 19:30</p>
-    </footer>
+<footer>
+  <p style="color:#cbd5e1; font-weight:700; margin-bottom:4px;">г. Астана, пр. Кабанбай батыра, 51</p>
+  <p>Ежедневно с 10:00 до 19:30</p>
+</footer>
 
-    <script>
-        function sendWhatsApp() {
-            const device = document.getElementById('device').value || 'Техника';
-            const problem = document.getElementById('problem').value || 'Нужна диагностика';
-            const phone = "77080742323"; // ВСТАВЬ ИХ НОМЕР СЮДА
-            const text = `Здравствуйте! Заявка с сайта.\nТехника: ${device}\nПроблема: ${problem}`;
-            window.open(`https://wa.me{phone}?text=${encodeURIComponent(text)}`, '_blank');
-        }
-    </script>
+<script>
+function goWa() {
+  var d = document.getElementById('dev').value || 'Техника';
+  var p = document.getElementById('prob').value || 'Нужна диагностика';
+  var phone = "77080742323";
+  var msg = "Здравствуйте! Заявка с сайта. Техника: " + d + ". Проблема: " + p;
+  window.location.href = "https://wa.me" + phone + "?text=" + encodeURIComponent(msg);
+}
+</script>
 
 </body>
 </html>
+
+
+    
